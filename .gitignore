@@ -2,3 +2,8 @@
 *.vcd
 *.out
 .run-verilog/
+build/
+frames/
+*.rgb
+__pycache__/
+*.py[cod]
