@@ -1,6 +1,6 @@
-# FarajaGPU
+# Faeli-GPU
 
-FarajaGPU is a miniature, educational 2D graphics processor written in
+Faeli-GPU is a miniature, educational 2D graphics processor written in
 Verilog. Its first demo is a Pong game rendered completely in hardware-style
 RTL and simulated without an FPGA.
 
@@ -9,7 +9,7 @@ Python 3. Icarus Verilog drives the included end-to-end simulation and image
 export; Verilator can be used for additional linting, and GTKWave can inspect
 the generated game-level waveform.
 
-## Why FarajaGPU exists
+## Why Faeli-GPU exists
 
 The project makes graphics and game logic concrete at the level of counters,
 state machines, rectangles, collisions, and pixel colors. It is intentionally
@@ -138,7 +138,7 @@ More detail is in [`docs/architecture.md`](docs/architecture.md).
 
 ## Roadmap
 
-1. FarajaGPU V1: Pong and the reusable raster pipeline
+1. Faeli-GPU V1: Pong and the reusable raster pipeline
 2. V2: Snake
 3. V3: Tetris
 4. V4: Sprite engine
